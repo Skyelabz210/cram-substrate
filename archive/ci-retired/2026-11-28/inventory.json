@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28",
+  "repository": "Skyelabz210/cram-substrate",
+  "source_commit": "c9148ba65f80cfd2b3873d2d1b6b336f829a4137",
+  "source_branch": "main",
+  "owner_instruction": "Retire CI; preserve only the named NINE65_v7 floating-point detection step.",
+  "definitions": [
+    {
+      "original_path": ".github/workflows/audit.yml",
+      "archive_path": "archive/ci-retired/2026-11-28/github-workflows/audit.yml",
+      "blob_sha": "535d5d6c05e55a6e744b0c84314096c3daa2b805",
+      "retained_float_step": false
+    }
+  ]
+}
